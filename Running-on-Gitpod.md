@@ -2,7 +2,10 @@ Gitpod allows you to run the notebooks online without installing. The process is
 
 **Note that you need to have a Github Account!!!!**
 If you haven't got a Github account, get one [here](https://github.com/join/)
-1. Visit [this gipod address](https://gitpod.io/#https://github.com/jgomezdans/pangeos_uq/)
+1. Visit [this gipod address](https://gitpod.io/#https://github.com/jgomezdans/pangeos_uq/). 
+    1. You can login to GitPod with your GitHub username. 
+    2. You do not need to give your LinkedIn details for the extra capabilities (unless you want to).
+    3. You will need to fill a short questionnaire on why you're using GitPod, and select your environment. Defaults are fine
 2. This will start a container with the materials running. 
 3. After a short wait, you should get the online VSCode screen on the browser. It should look like this:
 ![image](https://github.com/user-attachments/assets/05ae58c6-d638-4b4e-b207-b88e5f84e11b)
